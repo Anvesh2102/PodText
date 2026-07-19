@@ -1,0 +1,98 @@
+<section class="converter-section">
+
+    <div class="converter-card">
+
+        <h2>Start Converting</h2>
+
+        <p class="converter-subtitle">
+            Type, paste, or upload your document.
+            PodText will intelligently choose the best speech engine.
+        </p>
+
+        <!-- Text Area -->
+
+        <textarea
+            id="text-input"
+            placeholder="Type or paste your text here..."></textarea>
+
+        <!-- File Upload -->
+
+        <div class="upload-box">
+
+            <input
+                type="file"
+                id="file-input"
+                accept=".txt,.pdf,.doc,.docx"
+                hidden>
+
+            <label for="file-input" class="upload-label">
+
+                📄 Drag & Drop or Click to Upload
+
+                <small>
+                    Supports TXT, PDF and DOCX
+                </small>
+
+            </label>
+
+        </div>
+
+        <!-- Controls -->
+
+        <div class="controls">
+
+            <div class="control-group">
+
+                <label>Language</label>
+
+                <select id="language">
+
+                    {% for language in languages %}
+
+                    <option value="{{ language }}">
+
+                        {{ language }}
+
+                    </option>
+
+                    {% endfor %}
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="stats">
+
+            <div>
+
+                <strong id="word-count">0</strong>
+
+                <span>Words</span>
+
+            </div>
+
+            <div>
+
+                <strong id="char-count">0</strong>
+
+                <span>Characters</span>
+
+            </div>
+
+        </div>
+
+        <!-- Convert -->
+
+        <button id="convert-btn">
+
+            🎤 Convert to Speech
+
+        </button>
+
+    </div>
+
+</section>
