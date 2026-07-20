@@ -1,8 +1,7 @@
-flask>=2.0,<3.0
+Flask>=2.0,<3.0
 pyttsx3>=2.90
-pypdf2>=3.0
+PyPDF2>=3.0
 python-docx>=0.8.11
-flask-pymongo>=2.3
-gtts>=2.2
+gTTS>=2.2
+deep-translator>=1.11.4
 requests>=2.28
-
